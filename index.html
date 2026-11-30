@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RSC WEBSITE</title>
+
+    <style>
+        body {
+            background-image: url("BGRSC.jfif");
+            background-color: #FFCAD7;
+            background-repeat: no-repeat;
+            background-size: 100% auto;
+            background-position: center top;
+            background-attachment: scroll;
+            font-family: "Arial Black", Arial, sans-serif;
+            color: #ffffff;
+            text-shadow: 2px 2px 10px #0a4272;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .menu {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    top: 24.6%;
+    left: 25%;
+width: 75%;
+    height: 70px;
+    box-sizing: border-box;
+    padding: 5px 22px 5px 0;
+}
+
+        .menu a {
+    background: #A3C7F2;
+    color: white;
+    flex: 1;
+    max-width: none;
+    min-width: 0;
+    text-align: center;
+    font-size: 20px;
+    padding: 16px 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transform: translateY(5px);
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.menu a:hover {
+    background: rgba(50, 127, 226, 0.575);
+    color: white;
+    transform: translateY(5px) scale(1.03);
+}
+
+        .page-spacer {
+            height: 340px;
+        }
+
+        .intro-section {
+            background-color: #cee6fe;
+            margin: 20px 2.5%;
+            padding: 15px;
+            border: 1px solid rgb(54, 104, 176);
+            border-radius: 12px;
+            box-sizing: border-box;
+            width: 95%;
+            max-width: 1500px;
+        }
+
+        .intro-section h1 {
+            color: white;
+            background-color: #acd5fd;
+            font-size: clamp(28px, 3.5vw, 50px);
+            font-family: "Arial Black", Arial, sans-serif;
+            text-align: center;
+            border: 2px solid #496b84;
+            border-radius: 8px;
+            margin: 0;
+            padding: 15px 10px;
+            overflow-wrap: break-word;
+        }
+
+        .intro-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 25px;
+            padding: 15px;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        .intro-text {
+            flex: 0 0 55%;
+            min-width: 0;
+            max-width: none;
+            text-align: center;
+            color: #5688c7;
+            text-shadow: none;
+            font-size: 18px;
+            line-height: 1.2;
+            letter-spacing: 0.3px;
+            word-spacing: 1px;
+        }
+
+        .intro-text h2 {
+            color: #376ba9;
+            font-size: 24px;
+            line-height: 1.2;
+            margin: 5px 0 10px;
+        }
+        
+        h4 {
+                   color: #ffffff;
+                   background-color: #376ba9;
+                  border-style: ridge;
+                  border-radius: 5px;
+                  margin-bottom: 5px;
+                  padding-bottom: 5px;
+                  margin-top: 0;}
+
+        .intro-text p {
+            margin: 8px 0;
+        }
+
+        .intro-text h3 {
+            color: #426289;
+            font-size: 20px;
+            line-height: 1.2;
+            margin: 10px 0 5px;
+        }
+
+        .intro-text ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .intro-text li {
+            margin: 0;
+            line-height: 1.15;
+        }
+
+        .intro-text .branch-title {
+            margin: 8px 0 4px;
+            font-weight: bold;
+            color: #0a4272;
+            font-size: 22px;
+            line-height: 1.2;
+        }
+
+        .intro-content img {
+            width: 58%;
+            max-width: 900px;
+            height: auto;
+            display: block;
+            flex-shrink: 0;
+            position: relative;
+            left: -130px;
+            margin: 0;
+            border: none;
+            box-sizing: border-box;
+            box-shadow: none;
+        }
+
+        @media (max-width: 900px) {
+            .menu {
+                padding: 0 10px;
+                gap: 8px;
+            }
+
+            .menu a {
+                font-size: 16px;
+            }
+
+            .intro-text {
+                flex: 0 0 45%;
+            }
+
+            .intro-content img {
+                width: 45%;
+                left: 30px;
+            }
+        }
+
+        @media (max-width: 750px) {
+            .page-spacer {
+                height: 250px;
+            }
+
+            .menu {
+                top: 25%;
+                padding: 10px;
+                height: auto;
+                flex-wrap: wrap;
+            }
+
+            .menu a {
+                flex: 1 1 40%;
+            }
+
+            .intro-content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .intro-text {
+                width: 100%;
+                flex: none;
+                max-width: none;
+            }
+
+            .intro-content img {
+                width: 90%;
+                max-width: 450px;
+                left: 0;
+            }
+
+            .intro-section h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="ABOUTT.html">About</a>
+        <a href="GALLERYY.html">Gallery</a>
+        <a href="CONTACTT.html">Contact</a>
+    </nav>
+
+    <div class="page-spacer"></div>
+
+    <div class="intro-section">
+
+        <h1>°❀⋆. I N T R O D U C T I O N 26 - 27 ! .⋆❀°</h1>
+
+        <div class="intro-content">
+
+            <div class="intro-text">
+
+                <h2>Welcome to the Rosenian Student Crusaders</h2>
+
+                <p>
+                    The <b><i>Rosenian Student Crusader</i></b>
+                    is the official student council of
+                    Colegio de Sta. Rosa - Makati.
+                </p>
+
+                <h3>We are divided into three Major Branches:</h3>
+
+                <p class="branch-title">› Executives:</p>
+
+                <ul>
+                    <li>• President: Kiara Contis</li>
+                    <li>• Vice President: Cara Garcia</li>
+                    <li>• Secretary: Ava Alcoba</li>
+                    <li>• Treasurer: Maggy Uibal</li>
+                    <li>• Auditor: Atasha Buling</li>
+                    <li>• Press Relations Officer (PRO): Kor Padagas</li>
+                </ul>
+
+                <p class="branch-title">› Batch Governors:</p>
+
+                <ul>
+                    <li>• Gr12 Batch Governor: Haley Marcelo</li>
+                    <li>• Gr11 Batch Governor: Anikka Valdez</li>
+                    <li>• Gr10 Batch Governor: Ayumi Hanawa</li>
+                    <li>• Gr9 Batch Governor: Adellene Bernardo</li>
+                    <li>• Gr8 Batch Governor: Patricia Bugayong</li>
+                    <li>• Gr7 Batch Governor: Jesy Guevarra</li>
+                </ul>
+
+                <p class="branch-title">› Vice Batch Governors:</p>
+
+                <ul>
+                    <li>• Gr12 Vice Batch Governor: Yna Garcia</li>
+                    <li>• Gr10 Vice Batch Governor: Andrea Casayuran</li>
+                    <li>• Gr9 Vice Batch Governor: Luciela Marquez</li>
+                    <li>• Gr8 Vice Batch Governor: Michelle Alviar</li>
+                    <li>• Gr7 Vice Batch Governor: Rio Sanjuan</li>
+                </ul>
+
+                  
+
+
+            </div>
+
+            <img src="RSCPIC.png" alt="RSC MEMBERS">
+
+          
+
+        </div>
+
+    </div>
+
+    <center><h2> Developed by: Ava Leira T. Alcoba & Princess Serenio
+    <br> of Grade 9-St.Agnes, 
+    <br>Images Taken from Pinterest and images taken from the RSC Gallery
+ </h2></center>
+
+</body>
+</html>
